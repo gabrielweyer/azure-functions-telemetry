@@ -1,8 +1,9 @@
 # Azure Functions Telemetry
 
-:rotating_light: The customisation supports **in-process** Functions only. **Isolated Functions are not supported**.
+> [!WARNING]
+> **This project is no longer supported and has been archived.** It only works with **in-process** Azure Functions, and [the in-process model for .NET apps in Azure Functions is no longer supported since 10 November 2026][in-process-retirement-notice]. [Migrate to the isolated worker model][migrate-isolated-worker-model].
 
-Beginning [10 November 2026, the in-process model for .NET apps in Azure Functions will no longer be supported][in-process-retirement-notice]. [Migrate to the isolated worked model][migrate-isolated-worker-model].
+:rotating_light: The customisation supports **in-process** Functions only. **Isolated Functions are not supported**.
 
 The Application Insights integration for Azure Functions `v4` suffers from a few quirks that can lead to a huge Application Insights bill:
 
